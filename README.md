@@ -87,28 +87,11 @@ src/
 
 ---
 
-## Getting started
+## Running it
 
-> Requires Node 20+, the Expo CLI, and a Supabase project.
+This is the mobile client of a full product. It talks to a **Supabase (Postgres 16) backend — schema, RLS policies, and data — which lives in a private repository and is not included here.** As a result, this repo is intended for reading the code and architecture rather than running a live instance: without the backend (and the `EXPO_PUBLIC_SUPABASE_*` environment variables) the app cannot authenticate or load data.
 
-```bash
-# 1. install
-npm install
-
-# 2. configure environment
-cp .env.example .env        # then fill in your Supabase URL + anon key
-
-# 3. run
-npx expo start              # press 'a' for Android, or scan the QR with Expo Go
-```
-
-To produce an installable Android build:
-
-```bash
-eas build -p android --profile preview
-```
-
-`.env` is gitignored — only `.env.example` is committed. See it for the required variables.
+The screenshots above are the best way to see it in action.
 
 ---
 
