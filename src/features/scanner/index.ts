@@ -1,0 +1,1 @@
+export { SerialScanner } from './SerialScanner';
