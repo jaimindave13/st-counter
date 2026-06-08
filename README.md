@@ -16,13 +16,10 @@ Built to run on a single counter phone: a shopkeeper can ring up a sale, take an
 
 ## Screenshots
 
-> _Add screenshots or a short demo GIF here — for a mobile app this is the part that sells it._
-
-<!--
-| Home | New Sale | Inventory | Warranty |
+| Home | Sale — exchange credit | Inventory | Reports |
 |---|---|---|---|
-| ![Home](docs/screens/home.png) | ![Sale](docs/screens/sale.png) | ![Inventory](docs/screens/inventory.png) | ![Warranty](docs/screens/warranty.png) |
--->
+| ![Home dashboard](docs/screens/home.png) | ![Sale with old-battery exchange credit](docs/screens/sale.png) | ![Inventory with stock levels](docs/screens/inventory.png) | ![Sales reports and analytics](docs/screens/reports.png) |
+| Daily revenue, mechanic dues & out-of-stock at a glance | MRP → discount → old-battery value → total, with payment mode | Per-SKU pricing, warranty & live stock badges | 30-day revenue, profit %, and daily/weekly trends |
 
 ---
 
